@@ -9,27 +9,27 @@
 <h3 align="center">— LANGUAGES —</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" height="56" alt="JavaScript" title="JavaScript">
-  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="56" height="56" alt="TypeScript" title="TypeScript">
-  <img src="https://skillicons.dev/icons?i=css&theme=dark" width="56" height="56" alt="CSS" title="CSS">
-  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="56" height="56" alt="Python" title="Python">
-  <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="56" height="56" alt="C#" title="C#">
-  <img src="https://skillicons.dev/icons?i=html&theme=dark" width="56" height="56" alt="HTML" title="HTML">
-  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="56" height="56" alt="PL/pgSQL" title="PL/pgSQL">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="56" height="56" alt="JavaScript" title="JavaScript">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="56" height="56" alt="TypeScript" title="TypeScript">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="56" height="56" alt="CSS" title="CSS">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="56" height="56" alt="Python" title="Python">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="56" height="56" alt="C#" title="C#">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="56" height="56" alt="HTML" title="HTML">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="56" height="56" alt="PL/pgSQL" title="PL/pgSQL">&nbsp;
 </p>
 
 <h3 align="center">— TOOLS —</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="56" height="56" alt="React" title="React">
-  <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="56" height="56" alt="Vite" title="Vite">
-  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="56" height="56" alt="Node.js" title="Node.js">
-  <img src="https://skillicons.dev/icons?i=express&theme=dark" width="56" height="56" alt="Express" title="Express">
-  <img src="https://skillicons.dev/icons?i=electron&theme=dark" width="56" height="56" alt="Electron" title="Electron">
-  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="56" height="56" alt="Tailwind" title="Tailwind">
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="56" height="56" alt="MySQL" title="MySQL">
-  <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="56" height="56" alt="Supabase" title="Supabase">
-  <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="56" height="56" alt="Cloudflare" title="Cloudflare">
-  <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="56" height="56" alt="AWS" title="AWS">
-  <img src="https://skillicons.dev/icons?i=redis&theme=dark" width="56" height="56" alt="Redis" title="Redis">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="56" height="56" alt="React" title="React">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="56" height="56" alt="Vite" title="Vite">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="56" height="56" alt="Node.js" title="Node.js">&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/express-dark.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="56" height="56" alt="Express" title="Express"></picture>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg" width="56" height="56" alt="Electron" title="Electron">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="56" height="56" alt="Tailwind" title="Tailwind">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="56" height="56" alt="MySQL" title="MySQL">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="56" height="56" alt="Supabase" title="Supabase">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="56" height="56" alt="Cloudflare" title="Cloudflare">&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/aws-dark.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="56" height="56" alt="AWS" title="AWS"></picture>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="56" height="56" alt="Redis" title="Redis">&nbsp;
 </p>
