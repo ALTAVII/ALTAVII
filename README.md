@@ -14,10 +14,6 @@
 
 <p align="center"><a href="https://alta-ywc.vercel.app"><img src="https://img.shields.io/badge/See_my_portfolio-e6e4df?style=for-the-badge" height="32" alt="See my portfolio"></a></p>
 
-<p align="center">
-  <a href="https://discord.com/users/741417135879749802"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/discord/5865F2"><img src="https://cdn.simpleicons.org/discord/5865F2" width="32" height="32" alt="Discord: a.ywc" title="a.ywc"></picture></a>
-</p>
-
 <br>
 
 <h3 align="center">— WHAT I BUILD —</h3>
@@ -67,4 +63,12 @@
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ALTAVII&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=FFFFFF&amp;dates=8B949E&amp;disable_animations=true"><img src="https://streak-stats.demolab.com/?user=ALTAVII&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=FFFFFF&amp;dates=8B949E&amp;disable_animations=true" alt="GitHub contribution stats"></picture>
+</p>
+
+<br>
+
+<h3 align="center">— CONTACT —</h3>
+
+<p align="center">
+  <a href="https://discord.com/users/741417135879749802"><img src="https://img.shields.io/badge/Discord_·_a.ywc-e6e4df?style=for-the-badge&logo=discord&logoColor=161616" height="32" alt="Discord: a.ywc"></a>
 </p>
