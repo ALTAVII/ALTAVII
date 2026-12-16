@@ -1,7 +1,5 @@
 <h1 align="center">A L T A</h1>
 
-<p align="center"><b>YOUNG WEST COAST</b> · <code>YWC ST</code></p>
-
 <h3 align="center">— LANGAGES —</h3>
 
 <p align="center">
