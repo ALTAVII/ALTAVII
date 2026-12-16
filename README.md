@@ -6,8 +6,6 @@
   and automation tools in Python.
 </p>
 
-<h3 align="center">— LANGUAGES —</h3>
-
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/js.svg"><img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/js.svg" width="56" height="56" alt="JavaScript" title="JavaScript"></picture>&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/ts.svg"><img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/ts.svg" width="56" height="56" alt="TypeScript" title="TypeScript"></picture>&nbsp;
@@ -16,11 +14,6 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="56" height="56" alt="C#" title="C#"></picture>&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="56" height="56" alt="HTML" title="HTML"></picture>&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="56" height="56" alt="PL/pgSQL" title="PL/pgSQL"></picture>&nbsp;
-</p>
-
-<h3 align="center">— TOOLS —</h3>
-
-<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="56" height="56" alt="React" title="React"></picture>&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="56" height="56" alt="Vite" title="Vite"></picture>&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="56" height="56" alt="Node.js" title="Node.js"></picture>&nbsp;
