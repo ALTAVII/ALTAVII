@@ -1,18 +1,20 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/banner-transparent.png"><img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/banner-transparent.png" width="100%" alt="ALTA"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/banner-cropped.png"><img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/banner-cropped.png" width="360" alt="ALTA"></picture>
 </p>
 
 <p align="center">
-  JavaScript and TypeScript developer.<br>
+  <b>JavaScript and TypeScript developer.</b><br>
   I build web apps with React and Node.js, desktop apps with Electron<br>
   and automation tools in Python.
 </p>
 
+<p align="center">🏐 Currently working on <b>+1 Beach Volley</b>, a Roblox game.</p>
+
 <p align="center">
-  <a href="https://discord.com/users/741417135879749802"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/discord/5865F2"><img src="https://cdn.simpleicons.org/discord/5865F2" width="40" height="40" alt="Discord: a.ywc" title="a.ywc"></picture></a>
+  <a href="https://discord.com/users/741417135879749802"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/discord/5865F2"><img src="https://cdn.simpleicons.org/discord/5865F2" width="32" height="32" alt="Discord: a.ywc" title="a.ywc"></picture></a>
 </p>
 
-<p align="center">Currently working on <b>+1 Beach Volley</b>, a Roblox game.</p>
+<br>
 
 <h3 align="center">— LANGUAGES —</h3>
 
@@ -24,6 +26,8 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="56" height="56" alt="C#" title="C#"></picture>&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html&theme=dark"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="56" height="56" alt="HTML" title="HTML"></picture>&nbsp;
 </p>
+
+<br>
 
 <h3 align="center">— TOOLS —</h3>
 
@@ -39,6 +43,8 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/aws-dark.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="56" height="56" alt="AWS" title="AWS"></picture>&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="56" height="56" alt="Redis" title="Redis"></picture>&nbsp;
 </p>
+
+<br>
 
 <h3 align="center">— STATS —</h3>
 
