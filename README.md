@@ -31,4 +31,9 @@
     <td align="center" width="140"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="96" height="96" alt="MySQL"><br><b>MySQL</b></td>
     <td align="center" width="140"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="96" height="96" alt="Supabase"><br><b>Supabase</b></td>
   </tr>
+  <tr>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="96" height="96" alt="Cloudflare"><br><b>Cloudflare</b></td>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="96" height="96" alt="AWS"><br><b>AWS</b></td>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="96" height="96" alt="Redis"><br><b>Redis</b></td>
+  </tr>
 </table>
