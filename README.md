@@ -8,38 +8,28 @@
 
 <h3 align="center">— LANGUAGES —</h3>
 
-<table align="center">
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" height="56" alt="JavaScript"><br><b>JavaScript</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="56" height="56" alt="TypeScript"><br><b>TypeScript</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="56" height="56" alt="CSS"><br><b>CSS</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="56" height="56" alt="Python"><br><b>Python</b></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="56" height="56" alt="C#"><br><b>C#</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="56" height="56" alt="HTML"><br><b>HTML</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="56" height="56" alt="PL/pgSQL"><br><b>PL/pgSQL</b></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" height="56" alt="JavaScript" title="JavaScript">
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="56" height="56" alt="TypeScript" title="TypeScript">
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" width="56" height="56" alt="CSS" title="CSS">
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="56" height="56" alt="Python" title="Python">
+  <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="56" height="56" alt="C#" title="C#">
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" width="56" height="56" alt="HTML" title="HTML">
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="56" height="56" alt="PL/pgSQL" title="PL/pgSQL">
+</p>
 
 <h3 align="center">— TOOLS —</h3>
 
-<table align="center">
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="56" height="56" alt="React"><br><b>React</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="56" height="56" alt="Vite"><br><b>Vite</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="56" height="56" alt="Node.js"><br><b>Node.js</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="56" height="56" alt="Express"><br><b>Express</b></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=electron&theme=dark" width="56" height="56" alt="Electron"><br><b>Electron</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="56" height="56" alt="Tailwind"><br><b>Tailwind</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="56" height="56" alt="MySQL"><br><b>MySQL</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="56" height="56" alt="Supabase"><br><b>Supabase</b></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="56" height="56" alt="Cloudflare"><br><b>Cloudflare</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="56" height="56" alt="AWS"><br><b>AWS</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="56" height="56" alt="Redis"><br><b>Redis</b></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="56" height="56" alt="React" title="React">
+  <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="56" height="56" alt="Vite" title="Vite">
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="56" height="56" alt="Node.js" title="Node.js">
+  <img src="https://skillicons.dev/icons?i=express&theme=dark" width="56" height="56" alt="Express" title="Express">
+  <img src="https://skillicons.dev/icons?i=electron&theme=dark" width="56" height="56" alt="Electron" title="Electron">
+  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="56" height="56" alt="Tailwind" title="Tailwind">
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="56" height="56" alt="MySQL" title="MySQL">
+  <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="56" height="56" alt="Supabase" title="Supabase">
+  <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="56" height="56" alt="Cloudflare" title="Cloudflare">
+  <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="56" height="56" alt="AWS" title="AWS">
+  <img src="https://skillicons.dev/icons?i=redis&theme=dark" width="56" height="56" alt="Redis" title="Redis">
+</p>
