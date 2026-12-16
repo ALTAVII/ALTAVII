@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/banner.png"><img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/banner.png" width="100%" alt="ALTA"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/banner-transparent.png"><img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/banner-transparent.png" width="100%" alt="ALTA"></picture>
 </p>
 
 <p align="center">
