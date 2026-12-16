@@ -15,16 +15,16 @@
 <h3 align="center">— LANGAGES —</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/Shell-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell">
-  <img src="https://img.shields.io/badge/PL%2FpgSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" alt="PL/pgSQL">
-  <img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="PowerShell">
-  <img src="https://img.shields.io/badge/Batch-000000?style=for-the-badge&logo=windowsterminal&logoColor=white" alt="Batch">
+  <img src="https://img.shields.io/badge/JavaScript-56.5%25-000000?style=for-the-badge&labelColor=444444&logo=javascript&logoColor=white" alt="JavaScript 56.5%">
+  <img src="https://img.shields.io/badge/TypeScript-19.3%25-000000?style=for-the-badge&labelColor=444444&logo=typescript&logoColor=white" alt="TypeScript 19.3%">
+  <img src="https://img.shields.io/badge/CSS-15.1%25-000000?style=for-the-badge&labelColor=444444&logo=css&logoColor=white" alt="CSS 15.1%">
+  <img src="https://img.shields.io/badge/Python-7.0%25-000000?style=for-the-badge&labelColor=444444&logo=python&logoColor=white" alt="Python 7.0%">
+  <img src="https://img.shields.io/badge/C%23-1.0%25-000000?style=for-the-badge&labelColor=444444&logo=dotnet&logoColor=white" alt="C# 1.0%">
+  <img src="https://img.shields.io/badge/HTML-0.4%25-000000?style=for-the-badge&labelColor=444444&logo=html5&logoColor=white" alt="HTML 0.4%">
+  <img src="https://img.shields.io/badge/Shell-0.3%25-000000?style=for-the-badge&labelColor=444444&logo=gnubash&logoColor=white" alt="Shell 0.3%">
+  <img src="https://img.shields.io/badge/PL%2FpgSQL-0.2%25-000000?style=for-the-badge&labelColor=444444&logo=postgresql&logoColor=white" alt="PL/pgSQL 0.2%">
+  <img src="https://img.shields.io/badge/PowerShell-0.2%25-000000?style=for-the-badge&labelColor=444444&logo=gnubash&logoColor=white" alt="PowerShell 0.2%">
+  <img src="https://img.shields.io/badge/Batch-%3C0.1%25-000000?style=for-the-badge&labelColor=444444&logo=windowsterminal&logoColor=white" alt="Batch &lt;0.1%">
 </p>
 
 <p align="center">
