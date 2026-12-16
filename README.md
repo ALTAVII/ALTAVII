@@ -8,9 +8,11 @@
   and automation tools in Python.
 </p>
 
-<p align="center">🏐 Currently working on <a href="https://www.roblox.com/fr/games/86164767884822/1-Beach-Volley"><b>+1 Beach Volley</b></a>, a Roblox game.</p>
+<p align="center">🏐 Currently working on <b>+1 Beach Volley</b>, a Roblox game.</p>
 
-<p align="center">🌐 <a href="https://alta-ywc.vercel.app"><b>See my portfolio</b></a></p>
+<p align="center"><a href="https://www.roblox.com/fr/games/86164767884822/1-Beach-Volley"><img src="https://img.shields.io/badge/Play_on_Roblox-e6e4df?style=for-the-badge&logo=roblox&logoColor=161616" height="32" alt="Play on Roblox"></a></p>
+
+<p align="center"><a href="https://alta-ywc.vercel.app"><img src="https://img.shields.io/badge/See_my_portfolio-e6e4df?style=for-the-badge" height="32" alt="See my portfolio"></a></p>
 
 <p align="center">
   <a href="https://discord.com/users/741417135879749802"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/discord/5865F2"><img src="https://cdn.simpleicons.org/discord/5865F2" width="32" height="32" alt="Discord: a.ywc" title="a.ywc"></picture></a>
@@ -21,11 +23,13 @@
 <h3 align="center">— WHAT I BUILD —</h3>
 
 <p align="center">
-  <a href="https://github.com/ALTAVII/YWC-Architect"><b>YWC Architect</b></a><br>
+  <b>YWC Architect</b><br>
   2D/3D floor plan software for preparing renovation work,<br>
   in the browser or as a desktop app.<br>
   <sub><code>TypeScript</code> · <code>Three.js</code> · <code>Vite</code> · <code>Electron</code></sub>
 </p>
+
+<p align="center"><a href="https://github.com/ALTAVII/YWC-Architect"><img src="https://img.shields.io/badge/View_on_GitHub-e6e4df?style=for-the-badge&logo=github&logoColor=161616" height="32" alt="View YWC Architect on GitHub"></a></p>
 
 <br>
 
