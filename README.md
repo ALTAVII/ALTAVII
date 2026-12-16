@@ -37,3 +37,9 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/aws-dark.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="56" height="56" alt="AWS" title="AWS"></picture>&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="56" height="56" alt="Redis" title="Redis"></picture>&nbsp;
 </p>
+
+<h3 align="center">— STATS —</h3>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ALTAVII&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF"><img src="https://streak-stats.demolab.com/?user=ALTAVII&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF" alt="GitHub contribution stats"></picture>
+</p>
