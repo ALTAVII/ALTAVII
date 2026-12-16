@@ -31,10 +31,4 @@
     <td align="center" width="140"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="96" height="96" alt="MySQL"><br><b>MySQL</b></td>
     <td align="center" width="140"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="96" height="96" alt="Supabase"><br><b>Supabase</b></td>
   </tr>
-  <tr>
-    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=discordjs&theme=dark" width="96" height="96" alt="Discord.js"><br><b>Discord.js</b></td>
-    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="96" height="96" alt="Vercel"><br><b>Vercel</b></td>
-    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="96" height="96" alt="GitHub Actions"><br><b>GitHub Actions</b></td>
-    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="96" height="96" alt="Git"><br><b>Git</b></td>
-  </tr>
 </table>
