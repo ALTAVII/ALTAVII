@@ -1,5 +1,11 @@
 <h1 align="center">A L T A</h1>
 
+<p align="center">
+  Développeur JavaScript et TypeScript.<br>
+  Je crée des applications web avec React et Node.js, des applications de bureau avec Electron<br>
+  et des outils d'automatisation en Python.
+</p>
+
 <h3 align="center">— LANGAGES —</h3>
 
 <table align="center">
