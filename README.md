@@ -15,3 +15,26 @@
     <td align="center" width="140"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="96" height="96" alt="PL/pgSQL"><br><b>PL/pgSQL</b><br><code>0.2%</code></td>
   </tr>
 </table>
+
+<h3 align="center">— TOOLS —</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="96" height="96" alt="React"><br><b>React</b></td>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="96" height="96" alt="Vite"><br><b>Vite</b></td>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="96" height="96" alt="Node.js"><br><b>Node.js</b></td>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="96" height="96" alt="Express"><br><b>Express</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=electron&theme=dark" width="96" height="96" alt="Electron"><br><b>Electron</b></td>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="96" height="96" alt="Tailwind"><br><b>Tailwind</b></td>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="96" height="96" alt="MySQL"><br><b>MySQL</b></td>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="96" height="96" alt="Supabase"><br><b>Supabase</b></td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=discordjs&theme=dark" width="96" height="96" alt="Discord.js"><br><b>Discord.js</b></td>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="96" height="96" alt="Vercel"><br><b>Vercel</b></td>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="96" height="96" alt="GitHub Actions"><br><b>GitHub Actions</b></td>
+    <td align="center" width="140"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="96" height="96" alt="Git"><br><b>Git</b></td>
+  </tr>
+</table>
