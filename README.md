@@ -8,6 +8,10 @@
   and automation tools in Python.
 </p>
 
+<p align="center">
+  <a href="https://discord.com/users/741417135879749802"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/discord/5865F2"><img src="https://cdn.simpleicons.org/discord/5865F2" width="40" height="40" alt="Discord: a.ywc" title="a.ywc"></picture></a>
+</p>
+
 <h3 align="center">— LANGUAGES —</h3>
 
 <p align="center">
