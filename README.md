@@ -16,7 +16,9 @@
 
 <br>
 
-<h3 align="center">— WHAT I BUILD —</h3>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/title-build.png"><img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/title-build.png" height="40" alt="What I Build"></picture>
+</p>
 
 <p align="center">
   <b>YWC Architect</b><br>
@@ -29,7 +31,9 @@
 
 <br>
 
-<h3 align="center">— LANGUAGES —</h3>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/title-languages.png"><img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/title-languages.png" height="40" alt="Languages"></picture>
+</p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js&theme=dark"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" height="56" alt="JavaScript" title="JavaScript"></picture>&nbsp;
@@ -42,7 +46,9 @@
 
 <br>
 
-<h3 align="center">— TOOLS —</h3>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/title-tools.png"><img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/title-tools.png" height="40" alt="Tools"></picture>
+</p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="56" height="56" alt="React" title="React"></picture>&nbsp;
@@ -59,7 +65,9 @@
 
 <br>
 
-<h3 align="center">— STATS —</h3>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/title-stats.png"><img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/title-stats.png" height="40" alt="Stats"></picture>
+</p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ALTAVII&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=FFFFFF&amp;dates=8B949E&amp;disable_animations=true"><img src="https://streak-stats.demolab.com/?user=ALTAVII&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=FFFFFF&amp;dates=8B949E&amp;disable_animations=true" alt="GitHub contribution stats"></picture>
@@ -67,7 +75,9 @@
 
 <br>
 
-<h3 align="center">— CONTACT —</h3>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/title-contact.png"><img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/title-contact.png" height="40" alt="Contact"></picture>
+</p>
 
 <p align="center">
   <a href="https://discord.com/users/741417135879749802"><img src="https://img.shields.io/badge/Discord_·_a.ywc-e6e4df?style=for-the-badge&logo=discord&logoColor=161616" height="32" alt="Discord: a.ywc"></a>
