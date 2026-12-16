@@ -1,4 +1,6 @@
-<h1 align="center">A L T A</h1>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/banner.png"><img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/banner.png" width="100%" alt="ALTA"></picture>
+</p>
 
 <p align="center">
   JavaScript and TypeScript developer.<br>
