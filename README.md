@@ -41,5 +41,5 @@
 <h3 align="center">— STATS —</h3>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ALTAVII&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF"><img src="https://streak-stats.demolab.com/?user=ALTAVII&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF" alt="GitHub contribution stats"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ALTAVII&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=FFFFFF&amp;dates=8B949E&amp;disable_animations=true"><img src="https://streak-stats.demolab.com/?user=ALTAVII&amp;theme=dark&amp;hide_border=true&amp;background=00000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=FFFFFF&amp;dates=8B949E&amp;disable_animations=true" alt="GitHub contribution stats"></picture>
 </p>
