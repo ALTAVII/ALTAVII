@@ -12,6 +12,8 @@
   <a href="https://discord.com/users/741417135879749802"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/discord/5865F2"><img src="https://cdn.simpleicons.org/discord/5865F2" width="40" height="40" alt="Discord: a.ywc" title="a.ywc"></picture></a>
 </p>
 
+<p align="center">Currently working on <b>+1 Beach Volley</b>, a Roblox game.</p>
+
 <h3 align="center">— LANGUAGES —</h3>
 
 <p align="center">
