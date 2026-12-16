@@ -10,15 +10,15 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" height="56" alt="JavaScript"><br><b>JavaScript</b><br><code>56.5%</code></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="56" height="56" alt="TypeScript"><br><b>TypeScript</b><br><code>19.3%</code></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="56" height="56" alt="CSS"><br><b>CSS</b><br><code>15.1%</code></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="56" height="56" alt="Python"><br><b>Python</b><br><code>7.0%</code></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" height="56" alt="JavaScript"><br><b>JavaScript</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="56" height="56" alt="TypeScript"><br><b>TypeScript</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="56" height="56" alt="CSS"><br><b>CSS</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="56" height="56" alt="Python"><br><b>Python</b></td>
   </tr>
   <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="56" height="56" alt="C#"><br><b>C#</b><br><code>1.0%</code></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="56" height="56" alt="HTML"><br><b>HTML</b><br><code>0.4%</code></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="56" height="56" alt="PL/pgSQL"><br><b>PL/pgSQL</b><br><code>0.2%</code></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="56" height="56" alt="C#"><br><b>C#</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="56" height="56" alt="HTML"><br><b>HTML</b></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="56" height="56" alt="PL/pgSQL"><br><b>PL/pgSQL</b></td>
   </tr>
 </table>
 
