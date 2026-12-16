@@ -9,8 +9,8 @@
 <h3 align="center">— LANGUAGES —</h3>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="56" height="56" alt="JavaScript" title="JavaScript">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="56" height="56" alt="TypeScript" title="TypeScript">&nbsp;
+  <img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/js.svg" width="56" height="56" alt="JavaScript" title="JavaScript">&nbsp;
+  <img src="https://raw.githubusercontent.com/ALTAVII/ALTAVII/HEAD/assets/ts.svg" width="56" height="56" alt="TypeScript" title="TypeScript">&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="56" height="56" alt="CSS" title="CSS">&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="56" height="56" alt="Python" title="Python">&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="56" height="56" alt="C#" title="C#">&nbsp;
